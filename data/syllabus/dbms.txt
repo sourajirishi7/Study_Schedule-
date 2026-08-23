@@ -1,0 +1,26 @@
+DBMS Unit 1: Database Fundamentals
+- Definition of database, database system, and DBMS.
+- ER Model: Entities, attributes, relationships, cardinality, and mapping constraints.
+- Relational Model: Relations, keys (super key, candidate key, primary key, foreign key), relational integrity constraints.
+
+DBMS Unit 2: SQL and Indexing
+- SQL: DDL, DML, DCL commands.
+- Joins: Inner join, outer join, left join, right join, full join, cross join.
+- Nested Queries: Correlated and uncorrelated subqueries.
+- Indexes: Types of indexes, B-trees, B+ trees, hashing.
+
+DBMS Unit 3: Normalization
+- Functional Dependencies: Definition, closure, Armstrong's axioms.
+- Normal Forms: 1NF, 2NF, 3NF, BCNF.
+- Decomposition: Lossless join and dependency preserving decomposition.
+- Denormalization: When and why to denormalize.
+
+DBMS Unit 4: Transactions and Concurrency
+- Transactions: Properties of transactions (ACID).
+- Concurrency Control: Schedules, serializability, two-phase locking.
+- Recovery: Failure classification, log-based recovery, checkpoints.
+
+DBMS Unit 5: Advanced Topics
+- Query Optimization: Equivalence rules, cost estimation.
+- Distributed Databases: Fragmentation, replication, transparency.
+- NoSQL Overview: Key-value, document, column-family, and graph databases.

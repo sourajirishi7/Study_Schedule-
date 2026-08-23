@@ -1,0 +1,10 @@
+streamlit>=1.30.0
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+langchain-chroma>=0.1.0
+langgraph>=0.0.60
+google-generativeai>=0.4.0
+chromadb>=0.4.22
+python-dotenv>=1.0.0
+pandas>=2.0.0
+pydantic>=2.0.0

@@ -1,0 +1,30 @@
+Artificial Intelligence Unit 1: Intelligent Agents
+- Definition and history of AI.
+- Intelligent agents: Agent function, agent program, rationality.
+- PEAS framework: Performance measure, environment, actuators, sensors.
+- Types of agents: Simple reflex, model-based reflex, goal-based, utility-based.
+- Problem solving agents: Problem formulation, search strategies.
+
+Artificial Intelligence Unit 2: Search Algorithms
+- Uninformed search: Breadth-first search, depth-first search, uniform cost search, depth-limited search, iterative deepening.
+- Informed search: Greedy best-first search, A* search, heuristic functions.
+- Adversarial search: Game playing, minimax algorithm, alpha-beta pruning.
+- Constraint satisfaction problems: Backtracking, local search.
+
+Artificial Intelligence Unit 3: Knowledge Representation
+- Propositional logic and first-order logic.
+- Inference in first-order logic: Unification, forward chaining, backward chaining.
+- Knowledge representation using frames and semantic networks.
+- Rule-based systems and expert systems.
+
+Artificial Intelligence Unit 4: Machine Learning Fundamentals
+- Supervised learning: Classification, regression, decision trees.
+- Unsupervised learning: Clustering, dimensionality reduction.
+- Neural networks: Perceptron, multilayer networks, backpropagation.
+- Introduction to deep learning and transformers.
+
+Artificial Intelligence Unit 5: Natural Language Processing and Ethics
+- NLP basics: Tokenization, stemming, lemmatization.
+- Text classification and sentiment analysis.
+- AI ethics: Bias, fairness, transparency, and responsible AI.
+- Future of AI: AGI, societal impact, and research directions.

@@ -1,0 +1,28 @@
+Operating Systems Unit 1: OS Basics
+- Definition and functions of an operating system.
+- System calls and system programs.
+- Process management: Process concept, process states, process control block.
+- CPU scheduling: Scheduling criteria, scheduling algorithms (FCFS, SJF, Round Robin, Priority).
+
+Operating Systems Unit 2: Threads and Synchronization
+- Threads: Thread models, user-level threads, kernel-level threads.
+- CPU Scheduling: Multilevel queue scheduling, multilevel feedback queue scheduling.
+- Synchronization: Critical section problem, race conditions, Peterson's solution, mutex, semaphores.
+- Classical synchronization problems: Producer-consumer, reader-writer, dining philosophers.
+
+Operating Systems Unit 3: Deadlocks
+- Deadlock characterization: Mutual exclusion, hold and wait, no preemption, circular wait.
+- Methods for handling deadlocks: Prevention, avoidance, detection, recovery.
+- Banker's algorithm: Deadlock avoidance algorithm.
+- Deadlock detection algorithms.
+
+Operating Systems Unit 4: Memory Management
+- Memory management strategies: Contiguous allocation, paging, segmentation.
+- Virtual Memory: Demand paging, page replacement algorithms (FIFO, LRU, Optimal).
+- Page replacement algorithms: Implementation and performance.
+- Thrashing and working set model.
+
+Operating Systems Unit 5: File Systems and Disk Scheduling
+- File system interface: Files, directories, file operations.
+- File system implementation: File control block, inodes, directory implementation.
+- Disk scheduling algorithms: FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK.
